@@ -3,6 +3,7 @@ Welcome to the RepoTest_1 wiki!
 ![Captura de pantalla 2024-10-17 201027](https://github.com/user-attachments/assets/6cba732e-fa89-4831-b15d-db502075d0a5)
 
 2.    Crear un proyecto con el IDE de programación Netbeans, llamado proyecto01, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
+![PROYECTO 01](https://github.com/user-attachments/assets/6d829bd0-035d-4c09-8714-e3b140138f50)
 
 3.    En la clase Java (.java) creada mediante el proyecto de Netbeans, agregar el siguiente texto, para que se presente dicha información al ejecutar el programa:
 
