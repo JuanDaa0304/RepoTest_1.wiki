@@ -13,30 +13,39 @@ Manejado desde GitHub
 Recuerde usar la sentencia
 
 System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
+![PASO 3 NETBEANS](https://github.com/user-attachments/assets/bdd73bff-5feb-401e-971d-f383c3dc602c)
 
 4.    Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
+![PASO 4](https://github.com/user-attachments/assets/222b931c-b7cd-48da-b3b0-3f6e80d91a1a)
 
 5.    Ejecutar el comando
 
 git status
+![PASO 5](https://github.com/user-attachments/assets/b1c7f6de-28c8-46b1-8a2a-8a92d58269d8)
 
 Analizar la salida en consola
 
 6.    Ejecutar el comando
 
-git add .
+git 
+![PASO 6](https://github.com/user-attachments/assets/eaeeed0b-06f8-45b0-8944-0c27e6e9a7ff)
+add .
 
 7.    Ejecutar el comando
 
 git commit -a -m "primer commit"
+![PASO 7](https://github.com/user-attachments/assets/0c5d1215-9b78-41e4-9ce7-69ba03daa215)
+
 
 8.    Ejecutar el comando
 
 git push
 
 Es posible que deba usar el proceso de autenticación con el token (creado previamente)
+![PASO 8](https://github.com/user-attachments/assets/1376623e-2e1e-471f-bc12-7c21cdface2c)
 
 9.    Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, debe revisar los casos previos.
+![PASO 9](https://github.com/user-attachments/assets/4e006f30-c757-46c5-bfce-15f7bbd5353f)
 
 10.   Modificar la clase de Java creada en el proyecto de Netbeans, con el siguiente texto, para que se muestre cuando se ejecute el programa:
 
